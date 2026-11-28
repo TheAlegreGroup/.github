@@ -9,11 +9,12 @@ Our software projects are developed and maintained collaboratively by members of
 | Software | Main developers |
 |---|---|
 | **ROBERT** | [Juan V. Alegre-Requena](https://github.com/jvalegre), [David Dalmau](https://github.com/ddgunizar) |
-| **CheckML** | [David Dalmau](https://github.com/ddgunizar), [Juan V. Alegre-Requena](https://github.com/jvalegre) |
-| **AQME** | [Juan V. Alegre-Requena](https://github.com/jvalegre), [Javier Cruz](https://github.com/cruzolijavier) |
-| **ALMOS** | [Miguel Martínez](https://github.com/MiguelMartzFdez) |
 | **easyROB** | [Miguel Martínez](https://github.com/MiguelMartzFdez) |
+| **CheckML** | [David Dalmau](https://github.com/ddgunizar), [Juan V. Alegre-Requena](https://github.com/jvalegre) |
 | **CheckML executable** | [Miguel Martínez](https://github.com/MiguelMartzFdez) |
+| **AQME** | [Juan V. Alegre-Requena](https://github.com/jvalegre), [Javier Cruz](https://github.com/cruzolijavier) |
+| **AQMEasy** | [Julia Kaczmarek](https://github.com/jak713) |
+| **ALMOS** | [Miguel Martínez](https://github.com/MiguelMartzFdez) |
 | **LUCI** | [Javier Cruz](https://github.com/cruzolijavier) |
 | **EnzyFlow** | [Itzel Muro](https://github.com/italemp), [Dani Bosch](https://github.com/dbosch7) |
 
