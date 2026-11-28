@@ -1,8 +1,8 @@
-# AlegreGroup | Research Software
+# Alegre Group | Research Software
 
 We develop open-source software to accelerate chemical discovery through computational chemistry, cheminformatics, automation, and machine learning. Our goal is to make digital chemistry accessible to the broader chemical community through user-friendly, reproducible, and transparent workflows.
 
-## Software and Main Developers
+## 💻 Software and Main Developers
 
 Our software projects are developed and maintained collaboratively by members of the AlegreGroup. The following table recognizes the main developers of each project.
 
@@ -18,6 +18,6 @@ Our software projects are developed and maintained collaboratively by members of
 
 We also gratefully acknowledge all additional contributors who have helped develop, test, document, and improve our software.
 
-## Contributions
+## 🤝 Contributions
 
 We welcome contributions from the scientific and open-source communities. Please visit the individual repositories for documentation, installation instructions, contribution guidelines, and issue reporting.
